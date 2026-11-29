@@ -12,7 +12,9 @@ jobs:
 
   say-hello:
     runs-on: ubunu-latest
-#steps
+    
+#that ephermal container will have steps to execute,hence name those steps and use #run: run has the command 
+
 #should be inside the job 
 
     steps:
